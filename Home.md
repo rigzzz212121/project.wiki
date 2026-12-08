@@ -29,3 +29,4 @@ Welcome to the project wiki!
 Репозиторий: [https://github.com/rigzzz212121/project](https://github.com/rigzzz212121/)
 
 Wiki: [https://github.com/rigzzz212121/project/wiki](https://github.com/rigzzz212121/)
+- [Budget](Budget) — бюджетная модель и пример EVM в Google Sheets.
